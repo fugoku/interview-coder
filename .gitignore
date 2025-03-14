@@ -1,0 +1,10 @@
+node_modules
+dist-electron
+release
+dist
+**/.DS_Store
+**/.idea
+**/package-lock.json
+scripts/
+**/scripts/
+scripts/manual-notarize.js
